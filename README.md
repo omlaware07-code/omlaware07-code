@@ -31,20 +31,18 @@ I like making web apps and working with data. Right now I'm learning DevOps.
 
 ## Projects
 
-**[YatriFlow](https://github.com/omlaware07-code/yatriflow)**<br>
-I worked on this with Team Rajmudra. We cleared our college's internal round for SIH 2026.
+<table>
+<tr>
+<td width="50%" valign="top"><img src="assets/g1.svg" width="100%" alt="Used Car Price"><p>Enter a car's details and get an estimated price with a likely range. Trained on CarDekho listings.</p><p><b>Python · scikit-learn · Streamlit</b></p><p><a href="https://github.com/omlaware07-code/used-car-price-predictor">Code</a> · <a href="https://used-car-price-predictor-uijgeoenv4hyjlafnyl5lh.streamlit.app/">Live demo</a></p></td>
+<td width="50%" valign="top"><img src="assets/g2.svg" width="100%" alt="YatriFlow"><p>Suggests less crowded alternatives to busy destinations. Crowd levels are estimates, not live data. Built with Team Rajmudra.</p><p><b>Web app · PostgreSQL</b></p><p><a href="https://github.com/omlaware07-code/yatriflow">Code</a></p></td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="assets/g3.svg" width="100%" alt="Sales Forecast"><p>Seasonal Naive, Holt-Winters and SARIMA tested on simulated monthly sales.</p><p><b>Python · Time series</b></p><p><a href="https://github.com/omlaware07-code/vehicle-sales-forecasting">Code</a></p></td>
+<td width="50%" valign="top"><img src="assets/g4.svg" width="100%" alt="SankatSetu AI"><p>A prototype for reporting disasters and sorting which cases are urgent.</p><p><b>Prototype</b></p><p><a href="https://omlaware07-code.github.io/#experience">Details</a></p></td>
+</tr>
+</table>
 
-**[SankatSetu AI](https://omlaware07-code.github.io/#experience)**<br>
-A prototype for reporting disasters and sorting which cases are urgent. Presented at AI-EXTREME 2026.
-
-**[Vehicle sales forecasting](https://github.com/omlaware07-code/vehicle-sales-forecasting)**<br>
-I compared three forecasting methods on simulated monthly sales data.
-
-**[Automotive data analysis](https://github.com/omlaware07-code/automotive-eda-analysis)**<br>
-Exploring automotive data in Python, with a written report.
-
-**[My portfolio](https://omlaware07-code.github.io)**<br>
-More about me and my work.
+Also: [Automotive data analysis](https://github.com/omlaware07-code/automotive-eda-analysis) · [My portfolio](https://omlaware07-code.github.io)
 
 ## Internships
 
