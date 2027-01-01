@@ -42,7 +42,7 @@ Exploratory analysis of automotive data with a written report.<br>
 ### 🌐 [Portfolio Website](https://omlaware07-code.github.io)
 My personal site.
 
-### 🧭 YatriFlow
+### 🧭 [YatriFlow](https://github.com/omlaware07-code/yatriflow)
 Team Rajmudra's project, qualified in the **SIH 2026** internal hackathon.
 
 ### 🆘 SankatSetu AI
