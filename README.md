@@ -1,4 +1,4 @@
-<p align="center"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><img src="assets/banner-simple.svg" alt="Om Laware, AI and Data Science student" width="100%"></a></a></a></p>
+<p align="center"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><img src="assets/banner-name.svg" alt="Om Laware, AI and Data Science student" width="100%"></a></a></a></p>
 
 <p align="center"><a href="https://omlaware07-code.github.io"><img src="https://img.shields.io/badge/Portfolio-DB2777?style=for-the-badge" alt="Portfolio"></a> <a href="https://omlaware07-code.github.io/Om-Laware-Resume.pdf"><img src="https://img.shields.io/badge/Resume-EA580C?style=for-the-badge" alt="Resume"></a> <a href="https://www.linkedin.com/in/om-laware-7862ba374"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:omlaware07@gmail.com"><img src="https://img.shields.io/badge/Email-059669?style=for-the-badge" alt="Email"></a></p>
 
