@@ -7,11 +7,11 @@
 <a href="mailto:omlaware07@gmail.com">Email</a>
 </p>
 
-## About me
+<img src="assets/h-about.svg" alt="About me">
 
 I'm a B.Tech student in **Artificial Intelligence & Data Science** at Sanjivani University (2025–2029). I build web apps, work on data projects and am learning DevOps.
 
-## Tech stack
+<img src="assets/h-tech.svg" alt="Tech stack">
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -33,7 +33,7 @@ I'm a B.Tech student in **Artificial Intelligence & Data Science** at Sanjivani 
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-## Featured work
+<img src="assets/h-featured.svg" alt="Featured work">
 
 | Project | What it is |
 |---|---|
@@ -43,7 +43,7 @@ I'm a B.Tech student in **Artificial Intelligence & Data Science** at Sanjivani 
 | YatriFlow | Team Rajmudra's project, qualified in the SIH 2026 internal hackathon |
 | SankatSetu AI | Disaster reporting and triage prototype, presented at AI-EXTREME 2026 |
 
-## Experience
+<img src="assets/h-experience.svg" alt="Experience">
 
 - **Web Developer Intern, RabTech Academy** (Sep–Oct 2026): responsive interfaces and REST API features. Score 92/100 (A+) with a letter of recommendation.
 - **Automotive Data Science Analyst Intern, YuvaIntern** (2026): feature engineering and analysis on automotive datasets.
