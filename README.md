@@ -2,12 +2,12 @@
 
 <p align="center"><a href="https://omlaware07-code.github.io"><img src="https://img.shields.io/badge/Portfolio-DB2777?style=for-the-badge" alt="Portfolio"></a> <a href="https://omlaware07-code.github.io/Om-Laware-Resume.pdf"><img src="https://img.shields.io/badge/Resume-EA580C?style=for-the-badge" alt="Resume"></a> <a href="https://www.linkedin.com/in/om-laware-7862ba374"><img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge" alt="LinkedIn"></a> <a href="mailto:omlaware07@gmail.com"><img src="https://img.shields.io/badge/Email-059669?style=for-the-badge" alt="Email"></a></p>
 
-## 👋 About me
+## About me
 
-I'm a B.Tech student in **Artificial Intelligence & Data Science** at Sanjivani University (2025–2029).
-I build web apps, work on data projects and am learning DevOps.
+Hi, I'm Om. I study AI & Data Science at Sanjivani University (2025-2029).
+I like making web apps and working with data. Right now I'm learning DevOps.
 
-## 🛠️ Tech stack
+## Tools I use
 
 **Languages**<br>
 ![Python](https://img.shields.io/badge/Python-7C3AED?style=for-the-badge&logo=python&logoColor=white)
@@ -29,29 +29,27 @@ I build web apps, work on data projects and am learning DevOps.
 ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-C026D3?style=for-the-badge&logo=kubernetes&logoColor=white)
 
-## 🚀 Featured work
+## Projects
 
-### 📈 [Vehicle Sales Forecasting](https://github.com/omlaware07-code/vehicle-sales-forecasting)
-Seasonal Naive, Holt-Winters and SARIMA on simulated monthly sales.<br>
-`Python` `Time series`
+**[YatriFlow](https://github.com/omlaware07-code/yatriflow)**<br>
+I worked on this with Team Rajmudra. We cleared our college's internal round for SIH 2026.
 
-### 🚗 [Automotive EDA](https://github.com/omlaware07-code/automotive-eda-analysis)
-Exploratory analysis of automotive data with a written report.<br>
-`Python` `Data analysis`
+**SankatSetu AI**<br>
+A prototype for reporting disasters and sorting which cases are urgent. Presented at AI-EXTREME 2026.
 
-### 🌐 [Portfolio Website](https://omlaware07-code.github.io)
-My personal site.
+**[Vehicle sales forecasting](https://github.com/omlaware07-code/vehicle-sales-forecasting)**<br>
+I compared three forecasting methods on simulated monthly sales data.
 
-### 🧭 [YatriFlow](https://github.com/omlaware07-code/yatriflow)
-Team Rajmudra's project, qualified in the **SIH 2026** internal hackathon.
+**[Automotive data analysis](https://github.com/omlaware07-code/automotive-eda-analysis)**<br>
+Exploring automotive data in Python, with a written report.
 
-### 🆘 SankatSetu AI
-Disaster reporting and triage prototype, presented at **AI-EXTREME 2026**.
+**[My portfolio](https://omlaware07-code.github.io)**<br>
+More about me and my work.
 
-## 💼 Experience
+## Internships
 
-**🔹 Web Developer Intern · RabTech Academy** (Sep–Oct 2026)<br>
-Responsive interfaces and REST API features. Score **92/100 (A+)** with a letter of recommendation.
+**RabTech Academy**, web developer intern (Sep-Oct 2026)<br>
+Built responsive pages and REST API features. Scored 92/100 and got a recommendation letter.
 
-**🔹 Automotive Data Science Analyst Intern · YuvaIntern** (2026)<br>
-Feature engineering and analysis on automotive datasets.
+**YuvaIntern**, automotive data science analyst intern (2026)<br>
+Worked on feature engineering and analysis of automotive data.
