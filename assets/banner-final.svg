@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" width="900" height="240" font-family="Helvetica,Arial,sans-serif">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#1d4ed8"/><stop offset=".55" stop-color="#4338ca"/><stop offset="1" stop-color="#0ea5e9"/></linearGradient></defs>
+<rect width="900" height="240" rx="16" fill="url(#g)"/>
+<circle cx="760" cy="70" r="110" fill="#ffffff" opacity=".08"/>
+<circle cx="830" cy="190" r="80" fill="#ffffff" opacity=".10"/>
+<circle cx="660" cy="200" r="40" fill="#ffffff" opacity=".07"/>
+<text x="48" y="105" fill="#ffffff" font-size="52" font-weight="bold">Om Laware</text>
+<text x="48" y="150" fill="#dbeafe" font-size="21">AI &amp; Data Science · Web Apps · DevOps</text>
+<text x="48" y="188" fill="#bfdbfe" font-size="16">Build with data and code.</text>
+</svg>
