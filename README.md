@@ -34,7 +34,7 @@ I like making web apps and working with data. Right now I'm learning DevOps.
 **[YatriFlow](https://github.com/omlaware07-code/yatriflow)**<br>
 I worked on this with Team Rajmudra. We cleared our college's internal round for SIH 2026.
 
-**SankatSetu AI**<br>
+**[SankatSetu AI](https://omlaware07-code.github.io/#experience)**<br>
 A prototype for reporting disasters and sorting which cases are urgent. Presented at AI-EXTREME 2026.
 
 **[Vehicle sales forecasting](https://github.com/omlaware07-code/vehicle-sales-forecasting)**<br>
