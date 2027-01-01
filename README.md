@@ -33,7 +33,7 @@ I like making web apps and working with data. Right now I'm learning DevOps.
 
 <table>
 <tr>
-<td width="50%" valign="top"><img src="assets/g1.svg" width="100%" alt="Used Car Price"><p>Enter a car's details and get an estimated price with a likely range. Trained on CarDekho listings.</p><p><b>Python · scikit-learn · Streamlit</b></p><p><a href="https://github.com/omlaware07-code/used-car-price-predictor">Code</a> · <a href="https://used-car-price-predictor-uijgeoenv4hyjlafnyl5lh.streamlit.app/">Live demo</a></p></td>
+<td width="50%" valign="top"><img src="assets/g1.svg" width="100%" alt="Used Car Price"><img src="assets/car-app.png" width="100%" alt="Used Car Price Predictor app"><p>Enter a car's details and get an estimated price with a likely range. Trained on CarDekho listings.</p><p><b>Python · scikit-learn · Streamlit</b></p><p><a href="https://github.com/omlaware07-code/used-car-price-predictor">Code</a> · <a href="https://used-car-price-predictor-uijgeoenv4hyjlafnyl5lh.streamlit.app/">Live demo</a></p></td>
 <td width="50%" valign="top"><img src="assets/g2.svg" width="100%" alt="YatriFlow"><p>Suggests less crowded alternatives to busy destinations. Crowd levels are estimates, not live data. Built with Team Rajmudra.</p><p><b>Web app · PostgreSQL</b></p><p><a href="https://github.com/omlaware07-code/yatriflow">Code</a></p></td>
 </tr>
 <tr>
