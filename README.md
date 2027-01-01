@@ -1,4 +1,4 @@
-<p align="center"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><img src="assets/banner-3d.svg" alt="Om Laware, AI and Data Science student" width="100%"></a></a></a></p>
+<p align="center"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><a href="https://omlaware07-code.github.io"><img src="assets/banner-neon.svg" alt="Om Laware, AI and Data Science student" width="100%"></a></a></a></p>
 
 <p align="center">
 <a href="https://omlaware07-code.github.io">Portfolio</a> ·
