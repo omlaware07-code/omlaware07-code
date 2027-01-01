@@ -40,9 +40,11 @@ I like making web apps and working with data. Right now I'm learning DevOps.
 <td width="50%" valign="top"><img src="assets/g3.svg" width="100%" alt="Sales Forecast"><p>Seasonal Naive, Holt-Winters and SARIMA tested on simulated monthly sales.</p><p><b>Python · Time series</b></p><p><a href="https://github.com/omlaware07-code/vehicle-sales-forecasting">Code</a></p></td>
 <td width="50%" valign="top"><img src="assets/g4.svg" width="100%" alt="SankatSetu AI"><p>A prototype for reporting disasters and sorting which cases are urgent.</p><p><b>Prototype</b></p><p><a href="https://omlaware07-code.github.io/#experience">Details</a></p></td>
 </tr>
+<tr>
+<td width="50%" valign="top"><h3><a href="https://github.com/omlaware07-code/automotive-eda-analysis">Automotive data analysis</a></h3><p>Exploring automotive data in Python, with a written report.</p><p><b>Python · Data analysis</b></p></td>
+<td width="50%" valign="top"><a href="https://omlaware07-code.github.io"><img src="assets/portfolio.jpg" width="100%" alt="Portfolio home page"></a><h3><a href="https://omlaware07-code.github.io">My portfolio</a></h3><p>My projects, internships and resume in one place.</p></td>
+</tr>
 </table>
-
-Also: [Automotive data analysis](https://github.com/omlaware07-code/automotive-eda-analysis) · [My portfolio](https://omlaware07-code.github.io)
 
 ## Internships
 
