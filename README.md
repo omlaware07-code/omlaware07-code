@@ -44,6 +44,9 @@ I like making web apps and working with data. Right now I'm learning DevOps.
 <td width="50%" valign="top"><h3><a href="https://github.com/omlaware07-code/automotive-eda-analysis">Automotive data analysis</a></h3><p>Exploring automotive data in Python, with a written report.</p><p><b>Python · Data analysis</b></p></td>
 <td width="50%" valign="top"><a href="https://omlaware07-code.github.io"><img src="assets/portfolio.jpg" width="100%" alt="Portfolio home page"></a><h3><a href="https://omlaware07-code.github.io">My portfolio</a></h3><p>My projects, internships and resume in one place.</p></td>
 </tr>
+<tr>
+<td colspan="2"><img src="assets/bus-app.png" width="100%" alt="Sanjivani Bus Connect sign-in page"><h3><a href="https://sanjivani-campusbus.omlaware07.workers.dev">Sanjivani Bus Connect</a></h3><p>A campus bus app with separate sign-in for students, drivers and college admin. It has pages for bus tracking, stops, lost and found, updates and emergencies.</p></td>
+</tr>
 </table>
 
 ## Internships
