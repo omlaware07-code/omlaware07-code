@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/banner.svg" alt="Om Laware, AI and Data Science student" width="100%"></p>
+<p align="center"><img src="assets/banner-3d.svg" alt="Om Laware, AI and Data Science student" width="100%"></p>
 
 <p align="center">
 <a href="https://omlaware07-code.github.io">Portfolio</a> ·
